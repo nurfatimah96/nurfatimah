@@ -1,0 +1,338 @@
+/* CSS Document */
+* {
+    /* digunakan untuk menghapus seluruh padding dan margin standar yang diberikan browser pada elemen */
+   margin: 0;
+   padding: 0;
+ 
+   /* Menggunakan border-box dalam perhitungan dimensi box-nya */
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Quicksand', sans-serif;
+   margin: 0;
+   padding: 0;
+}
+
+main {
+   margin: 0;
+   padding: 0;
+   overflow: auto;
+}
+header	{
+	 position: fixed;
+	 width: 100%;
+	 background-color:#0066CC;
+	 opacity: 0.7;
+	 height: 80px;
+}
+nav {	
+	float: right;
+}
+
+ul.menu	{
+	list-style-type: none;
+	padding: 30px;
+    margin: 0;
+	height:30px;
+	overflow:hidden;
+	float: right;
+	
+}
+
+ul.menu li {
+   float:left;
+}
+
+ul.menu li a {
+	display: inline-block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 8px 16px;
+    text-decoration: none;
+    transition: 0.5s;
+    font-size: 17px;
+}
+ul.menu li a:hover {
+	color:#333333;
+}
+ul.menu li a:active {
+  	background-color:#666666;
+	color:#333333;
+}
+ul.menu li.icon {
+	display: none;
+}
+
+p	{
+	line-height:1.5;
+	padding:20px;
+	font-size:14px;
+	color:#333333;
+}
+
+h2 {
+	text-decoration:underline;
+    color:#333333;
+    text-align:center;
+	padding:30px;
+	margin: 30px;
+}
+ 
+h3 {
+   color:#000000;
+   text-align:center;
+   padding:100px;
+}
+
+h5 {
+   color:#000000;
+   text-align:center;
+   padding: 20px;
+   margin:0px 6px 0px 90px;
+}
+
+th	{
+	font-size:14px;
+	padding:3px;
+	width:110px;
+	border-left:3px solid #e0e0e0;
+	border-bottom: 3px solid #e0e0e0;
+	background:#1C8DFF;
+}
+td	{
+	font-size:13px;
+	padding:3px;
+	width:300px;
+	border-left:3px solid #e0e0e0;
+	border-bottom: 3px solid #e0e0e0;
+	background:#4FA7FF;
+}
+.logo	{
+	padding: 0px 30px 1px 180px;
+}
+.img-logo	{
+	float:left;
+	margin-right:100px;
+	margin-left:95px;
+	margin-top:130px;
+  	height:230px;
+}
+
+#home {
+	overflow:hidden;
+	padding: 80px;
+	background-image:url(img/petaIndonesia.png);
+	background-position: center;
+	background-attachment: fixed;
+	background-size: cover;
+	min-height:650px;
+	clear:both;
+}
+#module	{
+	padding: 50px;
+	background-image:url(img/bg1.jpg);
+	background-size: cover;
+	background-attachment: fixed;
+	min-height:40px;
+	color:#fff;
+	overflow:hidden;
+}
+#assignment	{
+	padding: 50px;
+	background-image:url(img/bg2.png);
+	background-size: cover;
+	background-attachment: fixed;
+	min-height:40px;
+	color:#fff;
+	overflow:hidden;
+}
+#biodata	{
+	padding: 50px;
+	background-image:url(img/bg1.jpg);
+	background-size: cover;
+	background-attachment: fixed;
+	min-height:40px;
+	color:#fff;
+	overflow:hidden;
+}
+.module-main	{
+	 flex-grow: 1;
+	 display:inline;
+     /* properti lainnya */
+     background-color:#87DCFC;
+     border: 2px solid black;
+     border-radius: 10px;
+}
+
+.article	{
+	display:flex;
+    width: 1100px;
+    height: 400px;
+    border-radius: 10px;
+    margin: 3px auto;
+	text-align:center;
+}
+.article-main	{
+	 float:right;
+	 overflow:visible;
+     margin: 20px;
+	 width:1000px;
+	 box-sizing: border-box;
+	 padding-left: 20px;
+}
+.article-main1	{
+	 flex-grow: 2;
+	 width:1000px;
+     /* properti lainnya */
+	 box-shadow: 6px 6px 5px 10px #666666;
+     background-color:rgb (255,255,255);  
+     margin: 20px;
+	 padding: 10px;
+     border: 2px solid black;
+     border-radius: 10px;
+}
+.article-main2	{
+	 flex-grow: 3;
+	 background-image:url(img/bg3.jpg);
+	 display:inline;
+	 margin-left:150px;
+	 margin-right: 155px;
+	 padding: 10px;
+	 width:1000px;
+     border-radius: 10px;
+}
+aside	{
+	 flex-grow: 1;
+	 display:inline;
+     /* properti lainnya */
+     background-color:rgba(181, 214, 240);
+	 opacity: 0.9;
+     margin: 10px;
+	 width:500px;
+	 padding: 15px;
+     border: 2px solid black;
+     border-radius: 10px;
+}
+
+table	{
+	text-align:left;
+	color:#FFFFFF;
+	padding:center;
+}
+.module	{
+	padding: 50px;
+	height:100px;
+	background-size: cover;
+	background-attachment: fixed;
+	min-height:40px;
+	color:#fff;
+	overflow:hidden;
+}
+.module-main	{
+	 flex-grow: 1;
+	 display:inline;
+     /* properti lainnya */
+     background-color:#87DCFC;
+     margin: 20px;
+	 padding: 10px;
+     border: 2px solid black;
+     border-radius: 10px;
+}
+.container	{
+	margin: 20px;
+	padding: 10px;
+	font-size:30px;
+    font-weight:100%;
+	padding:260px 90px 0px 0px;
+    color:#333333;
+	float: right;
+}
+.form	{
+	padding:15px 0px 0px 50px;
+	float:left;
+	display:block;
+}
+.form-main	{
+	float:right;
+	padding:40px 0px 0px 2px;
+}
+.form-control	{
+	clear:both;
+	float:left;
+	padding:10px;
+	height:40px;
+	width:450px;
+	margin:0px 0px 10px 110px;
+	background-color:#CCCCCC;
+	border-radius: 5px;
+    border: 1px solid rgba(204, 204, 204, 0.43);
+	
+}
+.form-textarea	{
+	height:100px;
+	width:450px;
+	padding:10px;
+	background-color:#CCCCCC;
+	margin:0px 4px 0px 100px;
+	border-radius: 5px;
+    border: 1px solid rgba(204, 204, 204, 0.43);
+}
+.button	{
+	float:right;
+	height:40px;
+	padding:10px;
+	background-color:#CCCCCC;
+	border-radius: 5px;
+	
+}
+.profile	{
+     background-color:#87DCFC;
+	 margin-left:30px;
+	 text-align:center;
+	 width:30%;
+	 padding: 10px;
+     border-radius: 10px;
+}
+footer {
+   padding: 10px;
+   color: white;
+   background-color:#3E9EFF;
+   text-align:center;
+   font-weight: bold;
+}
+
+ @media screen and (max-width: 1000px) {
+   nav {
+       width: 100%;
+       padding: 0;
+   }
+
+@media screen and (max-width:680px) {
+  ul.menu li:not(:first-child) {
+  	display: none;
+  }
+  ul.menu li.icon {
+    float: right;
+    display: inline-block;
+  }
+}
+
+@media screen and (max-width:680px) {
+  ul.menu.responsive {
+  	position: relative;
+  }
+  ul.menu.responsive li.icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  ul.menu.responsive li {
+    float: none;
+    display: inline;
+  }
+  ul.menu.responsive li a {
+    display: block;
+    text-align: left;
+  }
+}
